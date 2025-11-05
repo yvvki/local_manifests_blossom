@@ -25,6 +25,7 @@
   <project path="vendor/xiaomi/blossom" name="proprietary_vendor_xiaomi_blossom" remote="fukiame" />
 
   <!-- Samsung NFC -->
+  <remove-project path="hardware/samsung/nfc" />
   <project path="hardware/samsung/nfc" name="android_hardware_samsung_nfc" remote="fukiame" />
 
   <!-- RevampedFMRadio -->
