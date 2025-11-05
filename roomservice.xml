@@ -7,29 +7,27 @@
     revision="Blooming"
   />
 
-  <default remote="fukiame" />
-
   <!-- device tree -->
-  <project path="device/xiaomi/blossom" name="android_device_xiaomi_blossom" />
+  <project path="device/xiaomi/blossom" name="android_device_xiaomi_blossom" remote="fukiame" />
 
   <!-- SELinux policies -->
-  <project path="device/mediatek/sepolicy_vndr" name="android_device_mediatek_sepolicy_vndr" />
+  <project path="device/mediatek/sepolicy_vndr" name="android_device_mediatek_sepolicy_vndr" remote="fukiame" />
 
   <!-- hardware supports -->
-  <project path="hardware/mediatek" name="android_hardware_mediatek" />
+  <project path="hardware/mediatek" name="android_hardware_mediatek" remote="fukiame" />
 
   <!-- kernel tree -->
-  <project path="device/xiaomi/blossom-kernel" name="android_device_xiaomi_blossom-kernel" revision="yoka_rb1">
+  <project path="device/xiaomi/blossom-kernel" name="android_device_xiaomi_blossom-kernel" remote="fukiame" revision="yoka_rb1">
     <linkfile src="headers" dest="kernel/xiaomi/blossom" />
   </project>
 
   <!-- vendor tree -->
-  <project path="vendor/xiaomi/blossom" name="proprietary_vendor_xiaomi_blossom" />
+  <project path="vendor/xiaomi/blossom" name="proprietary_vendor_xiaomi_blossom" remote="fukiame" />
 
   <!-- Samsung NFC -->
-  <project path="hardware/samsung/nfc" name="android_hardware_samsung_nfc" />
+  <project path="hardware/samsung/nfc" name="android_hardware_samsung_nfc" remote="fukiame" />
 
   <!-- RevampedFMRadio -->
-  <project path="packages/apps/RevampedFMRadio" name="android_packages_apps_RevampedFMRadio" revision="lineage-23.0" />
+  <project path="packages/apps/RevampedFMRadio" name="android_packages_apps_RevampedFMRadio" remote="fukiame" revision="lineage-23.0" />
 
 </manifest>
