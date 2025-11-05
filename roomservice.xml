@@ -2,13 +2,22 @@
 <manifest>
 
   <remote
+    name="gitgud"
+    fetch="https://gitgud.io/pixelos-blossom"
+    revision="sixteen"
+  />
+  <remote
     name="fukiame"
     fetch="https://git.disroot.org/fukiame"
     revision="Blooming"
   />
+  <remote
+    name="namb20994"
+    fetch="https://gitlab.com/namb20994"
+  />
 
   <!-- device tree -->
-  <project path="device/xiaomi/blossom" name="android_device_xiaomi_blossom" remote="fukiame" />
+  <project path="device/xiaomi/blossom" name="android_device_xiaomi_blossom" remote="gitgud" />
 
   <!-- SELinux policies -->
   <project path="device/mediatek/sepolicy_vndr" name="android_device_mediatek_sepolicy_vndr" remote="fukiame" />
@@ -17,9 +26,7 @@
   <project path="hardware/mediatek" name="android_hardware_mediatek" remote="fukiame" />
 
   <!-- kernel tree -->
-  <project path="device/xiaomi/blossom-kernel" name="android_device_xiaomi_blossom-kernel" remote="fukiame" revision="yoka_rb1">
-    <linkfile src="headers" dest="kernel/xiaomi/blossom" />
-  </project>
+  <project path="kernel/xiaomi/blossom" name="extremeNiigo-kernel-xiaomi-blossom" remote="namb20994" revision="yoka_rb1" />
 
   <!-- vendor tree -->
   <project path="vendor/xiaomi/blossom" name="proprietary_vendor_xiaomi_blossom" remote="fukiame" />
